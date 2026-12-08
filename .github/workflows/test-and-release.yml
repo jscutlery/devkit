@@ -42,7 +42,9 @@ jobs:
         run: pnpm nx affected --target=test
 
   component-test:
-    runs-on: ubuntu-latest
+    # Playwright 1.50 cannot install WebKit's system dependencies on ubuntu-26.04 (now ubuntu-latest).
+    # Move back to ubuntu-latest once Playwright is upgraded to a release that supports it.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - name: Setup
