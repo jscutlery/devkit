@@ -12,6 +12,38 @@
   ],
   "peerDependencies": {
     "@jscutlery/swc-angular-plugin": ">=0.11.0 <1.0.0",
-    "@swc/core": "~1.16.0"
+    "@swc-next/core": ">=0.10.0 <0.11.0",
+    "@swc/core": "~1.16.0",
+    "@swc/helpers": ">=0.5.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "module": "./index.esm.js",
+      "default": "./index.cjs.js"
+    },
+    "./next": {
+      "types": "./next.d.ts",
+      "default": "./next.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@ampproject/remapping": "^2.3.0",
+    "magic-string": "^1.4.5"
+  },
+  "peerDependenciesMeta": {
+    "@jscutlery/swc-angular-plugin": {
+      "optional": true
+    },
+    "@swc-next/core": {
+      "optional": true
+    },
+    "@swc/core": {
+      "optional": true
+    },
+    "@swc/helpers": {
+      "optional": true
+    }
   }
 }

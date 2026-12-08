@@ -14,6 +14,10 @@
     - [1. Install](#1-install-1)
     - [2. Configure](#2-configure-1)
     - [3. Add `reflect-metadata`](#3-add-reflect-metadata-1)
+  - [🧪 Experimental: SWC Next](#-experimental-swc-next)
+    - [1. Install](#1-install-2)
+    - [2. Configure](#2-configure-2)
+    - [3. Add `reflect-metadata`](#3-add-reflect-metadata-2)
   - [🙋‍♂️ F.A.Q.](#️-faq)
     - [TypeScript property inheritance issue](#typescript-property-inheritance-issue)
   - [🥇 Benchmark Data](#-benchmark-data)
@@ -135,6 +139,60 @@ located at `src/test-setup.ts`.
 ```ts
 import 'reflect-metadata';
 ```
+
+## 🧪 Experimental: SWC Next
+
+[SWC Next](https://next.swc.rs) is the next-generation SWC toolchain (`@swc-next/core`). It can't load Wasm plugins, so
+`@jscutlery/swc-angular/next` does the work of `@jscutlery/swc-angular-plugin` before handing the code to SWC Next.
+
+Compared to the default setup:
+
+- no Wasm plugin, so no `@swc/core` version lock,
+- no `@swc/jest` or `unplugin-swc`: Jest and Vite are supported directly,
+- requires Node.js 20.19+ or 22.12+ (`@swc-next/core` is ESM-only),
+- `@swc-next/core` is pre-1.0: expect breaking changes between minor versions.
+
+### 1. Install
+
+```sh
+npm install -D @jscutlery/swc-angular @swc-next/core@~0.10.0 @swc/helpers
+```
+
+`@swc/helpers` is required because SWC Next imports its runtime helpers instead of inlining them.
+
+### 2. Configure
+
+With Jest:
+
+```js
+import { swcAngularJestTransformer } from '@jscutlery/swc-angular/next';
+
+export default {
+  // ...
+  transform: {
+    '^.+\\.(ts|mjs|js)$': swcAngularJestTransformer(),
+    // ...
+  },
+};
+```
+
+With Vitest:
+
+```js
+import { swcAngularVitePlugin } from '@jscutlery/swc-angular/next';
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  // ...
+  plugins: [swcAngularVitePlugin()],
+});
+```
+
+Both accept `{ useDefineForClassFields: false }` (cf. [TypeScript property inheritance issue](#typescript-property-inheritance-issue)).
+
+### 3. Add `reflect-metadata`
+
+Same as above: import `reflect-metadata` in your test setup file.
 
 ## 🙋‍♂️ F.A.Q.
 

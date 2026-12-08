@@ -64,6 +64,9 @@ importers:
         specifier: 0.16.3
         version: 0.16.3
     devDependencies:
+      '@ampproject/remapping':
+        specifier: ^2.3.0
+        version: 2.3.0
       '@analogjs/vite-plugin-angular':
         specifier: 2.9.7
         version: 2.9.7(cd5bde8c47b3315262cd97aceb8f1422)
@@ -166,6 +169,9 @@ importers:
       '@schematics/angular':
         specifier: 21.2.32
         version: 21.2.32(chokidar@5.0.0)
+      '@swc-next/core':
+        specifier: 0.10.0
+        version: 0.10.0
       '@swc-node/register':
         specifier: 1.12.1
         version: 1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3)
@@ -250,6 +256,9 @@ importers:
       jsonc-eslint-parser:
         specifier: ^2.4.2
         version: 2.4.2
+      magic-string:
+        specifier: ^1.4.5
+        version: 1.4.5
       mock-fs:
         specifier: ^5.4.1
         version: 5.5.0
@@ -394,12 +403,24 @@ importers:
 
   packages/swc-angular:
     dependencies:
+      '@ampproject/remapping':
+        specifier: ^2.3.0
+        version: 2.3.0
       '@jscutlery/swc-angular-plugin':
         specifier: '>=0.11.0 <1.0.0'
         version: 0.23.1
+      '@swc-next/core':
+        specifier: '>=0.10.0 <0.11.0'
+        version: 0.10.0
       '@swc/core':
         specifier: ~1.16.0
         version: 1.16.22(@swc/helpers@0.5.24)
+      '@swc/helpers':
+        specifier: '>=0.5.0'
+        version: 0.5.24
+      magic-string:
+        specifier: ^1.4.5
+        version: 1.4.5
 
   packages/swc-angular-plugin: {}
 
@@ -3053,6 +3074,9 @@ packages:
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
 
+  '@jridgewell/sourcemap-codec@1.6.0':
+    resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
+
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
@@ -5049,6 +5073,98 @@ packages:
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
+
+  '@swc-next/core-binding-darwin-arm64@0.10.0':
+    resolution: {integrity: sha512-cTnXMHuSyzvIYJpWd/wgoZ98nsDPLPPx/cmobQDNgmaekuGVU/PtXdEvsUJVqktMXb/znsasgt2C5ITajsV0TQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@swc-next/core-binding-darwin-x64@0.10.0':
+    resolution: {integrity: sha512-S/87JyxClT/7lJATQ+7HC4F7Tht3VKcQJxKA/3Nxd/6oXQTLz6Sk6+sinjaqIiOtrZNu5G4gZfquLtefLYpDPg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@swc-next/core-binding-linux-arm-gnueabihf@0.10.0':
+    resolution: {integrity: sha512-ZG9KIRnK/g7NH77Xofs/VXqnTUWMRtHBQe8NRS66HChFOIKoc5RY+UtX1rkDzjsLqAgqmX6ts5ywTq7FvfRP6Q==}
+    cpu: [arm]
+    os: [linux]
+
+  '@swc-next/core-binding-linux-arm64-gnu@0.10.0':
+    resolution: {integrity: sha512-P4ApoqVVTi8kK7oJSegxgG+jAEeKJ2IvcdNS+rQPlTkexhkdwTnLozNiwJkzuC3Ni/NkcC0DAhAR3u+dz0eUng==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/core-binding-linux-arm64-musl@0.10.0':
+    resolution: {integrity: sha512-CVHGiKNFgWm2XUc9HZFbnwSEwRafuck/0Clp+n+eNmba5PGQ906Zikzw1euExH0/DwkNtyHBCnLqyZxdi961TQ==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/core-binding-linux-ppc64-gnu@0.10.0':
+    resolution: {integrity: sha512-8L1zxVlTpHo03QjjhQ/j4qR/NXmt9jsAxlCax9agan1GnnRRhSCeU721ubXJ4a+pgfodXeYFWJw5Q0SvJvNbRg==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/core-binding-linux-riscv64-gnu@0.10.0':
+    resolution: {integrity: sha512-aO0x4/670OPaG/qwyNFDhSqLHOCaQXMzzIGMdMLUlJt0Q0RqUZCAYeVTPLt+0B2h5g8q83KjdkxaXtFsd7GAow==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/core-binding-linux-riscv64-musl@0.10.0':
+    resolution: {integrity: sha512-Pw2buLty3K13UVZ1mqhgdloPCDEYzS3C2lJKASu9E3w6rdjNFIwmlN0T5jJj5Ep2H1Rd8GFgdj4RyoQCWVHWnw==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/core-binding-linux-s390x-gnu@0.10.0':
+    resolution: {integrity: sha512-1j9fVvTXDbth/Ng848V31ZP6vWUYXVoQsShY4L0cy0fTSbpj1nt5uGykNkX1kdcBSb1ili2LO9+ihbo7i0Dfbw==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/core-binding-linux-x64-gnu@0.10.0':
+    resolution: {integrity: sha512-QWDatTQU3ayr2gGjxNvdfAsPSaD0CmqwEX27MHG996HDZNCqch8jxR7t+7/YfunKWORxmrblQvWZGbYjQ11Xsg==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/core-binding-linux-x64-musl@0.10.0':
+    resolution: {integrity: sha512-r1af++1JnCwG4KUcNlglOpnoyimk4ZYj48YCs5YUB8VXgr/itrunbHKvaHJZ+MmNkeSXNwK5UIrhRsB7/UAZ/g==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/core-binding-win32-arm64-msvc@0.10.0':
+    resolution: {integrity: sha512-38wjvtfKuqP92/9w245+lNAHDuTltKGg1k0aktvMX51ba53zTs+6YJjNb+pFMxO9Hg013V0M7WiKZ3NdXIPQug==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@swc-next/core-binding-win32-ia32-msvc@0.10.0':
+    resolution: {integrity: sha512-U9TvEY2wiz+cvNbD2pYBocrkS69JQLzZaKpPWbuHqndmhftSsC4iAhZO1/S/8TVQP4pnmWGKjPLixOYXLNKBnQ==}
+    cpu: [ia32]
+    os: [win32]
+
+  '@swc-next/core-binding-win32-x64-msvc@0.10.0':
+    resolution: {integrity: sha512-TGY8cdi4+Tq1vd7SFJE+9ycy3pnImAMxdRs83qWoOQ+OGVSlAcYkvUOuhx7EQ4+0WDIjZBUIc4H5/6D6PyD9jg==}
+    cpu: [x64]
+    os: [win32]
+
+  '@swc-next/core@0.10.0':
+    resolution: {integrity: sha512-2txRQ558FCELRM2cVZ0oi5Yr3Hl2NgNoBWdiDs7D+hAjJKFacO4DSiZGvbhCY1jkOVc12Ue867mA0fVFy4gLzg==}
+    peerDependencies:
+      '@swc-next/core-binding-wasm': 0.10.0
+    peerDependenciesMeta:
+      '@swc-next/core-binding-wasm':
+        optional: true
+
+  '@swc-next/types@0.10.0':
+    resolution: {integrity: sha512-mjPax/9ZK2AsQbOzDiHmrMvqHrOgHmktjBisOMnIenHn2IVM47HpxghlxvCeCMWsxFgHlmlngy4j5a9/jQ7T1w==}
+
+  '@swc-next/walker@0.10.0':
+    resolution: {integrity: sha512-bIskbfYwvPcg7PNJuZOjCfbHoExM3Mt2ivNBQsRdhBJV37R9rChHMc2aQtD9n5XhAMCX0W8LZdNuzQ18+K1ang==}
 
   '@swc-node/core@1.15.0':
     resolution: {integrity: sha512-WAerrrl087WgenB92XG4Th2t0NQFfMNLYSe0sW2cEMMqM/LQmP4rozsDJl0vuzTrbewjpKQryxFXI+aYig/dBg==}
@@ -8473,6 +8589,9 @@ packages:
 
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
+
+  magic-string@1.4.5:
+    resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
   magicast@0.5.2:
     resolution: {integrity: sha512-E3ZJh4J3S9KfwdjZhe2afj6R9lGIN5Pher1pF39UGrXRqq/VDaGVIGN13BjHd2u8B61hArAGOnso7nBOouW3TQ==}
@@ -14859,6 +14978,8 @@ snapshots:
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
 
+  '@jridgewell/sourcemap-codec@1.6.0': {}
+
   '@jridgewell/trace-mapping@0.3.31':
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
@@ -16737,6 +16858,72 @@ snapshots:
       '@sinonjs/commons': 3.0.1
 
   '@standard-schema/spec@1.1.0': {}
+
+  '@swc-next/core-binding-darwin-arm64@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-darwin-x64@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-arm-gnueabihf@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-arm64-gnu@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-arm64-musl@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-ppc64-gnu@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-riscv64-gnu@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-riscv64-musl@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-s390x-gnu@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-x64-gnu@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-linux-x64-musl@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-win32-arm64-msvc@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-win32-ia32-msvc@0.10.0':
+    optional: true
+
+  '@swc-next/core-binding-win32-x64-msvc@0.10.0':
+    optional: true
+
+  '@swc-next/core@0.10.0':
+    dependencies:
+      '@swc-next/types': 0.10.0
+      '@swc-next/walker': 0.10.0
+    optionalDependencies:
+      '@swc-next/core-binding-darwin-arm64': 0.10.0
+      '@swc-next/core-binding-darwin-x64': 0.10.0
+      '@swc-next/core-binding-linux-arm-gnueabihf': 0.10.0
+      '@swc-next/core-binding-linux-arm64-gnu': 0.10.0
+      '@swc-next/core-binding-linux-arm64-musl': 0.10.0
+      '@swc-next/core-binding-linux-ppc64-gnu': 0.10.0
+      '@swc-next/core-binding-linux-riscv64-gnu': 0.10.0
+      '@swc-next/core-binding-linux-riscv64-musl': 0.10.0
+      '@swc-next/core-binding-linux-s390x-gnu': 0.10.0
+      '@swc-next/core-binding-linux-x64-gnu': 0.10.0
+      '@swc-next/core-binding-linux-x64-musl': 0.10.0
+      '@swc-next/core-binding-win32-arm64-msvc': 0.10.0
+      '@swc-next/core-binding-win32-ia32-msvc': 0.10.0
+      '@swc-next/core-binding-win32-x64-msvc': 0.10.0
+
+  '@swc-next/types@0.10.0': {}
+
+  '@swc-next/walker@0.10.0': {}
 
   '@swc-node/core@1.15.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
     dependencies:
@@ -20773,6 +20960,10 @@ snapshots:
   magic-string@0.30.21:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.5.5
+
+  magic-string@1.4.5:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
 
   magicast@0.5.2:
     dependencies:
