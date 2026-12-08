@@ -29,8 +29,27 @@ exports.createTransformer = function createTransformer(options) {
   };
 };
 
+/* Vite hooks can be async, so `next.mjs` is loaded with `import()` instead of
+ * `require()`. With module customization hooks (e.g. tsx, used by Cypress to
+ * load `cypress.config.ts`), `require()` of an ES module resolves its imports
+ * with `require` conditions, which `@swc-next/core` doesn't export. */
 exports.swcAngularVitePlugin = function swcAngularVitePlugin(options) {
-  return load().swcAngularVitePlugin(options);
+  let plugin;
+  const loadPlugin = () =>
+    (plugin ??= import('./next.mjs').then((next) =>
+      next.swcAngularVitePlugin(options),
+    ));
+  return {
+    name: '@jscutlery/swc-angular/next',
+    enforce: 'pre',
+    config() {
+      /* Disable Vite's own TypeScript transform (oxc on Vite 8+, esbuild before). */
+      return { esbuild: false, oxc: false };
+    },
+    async transform(code, id) {
+      return (await loadPlugin()).transform(code, id);
+    },
+  };
 };
 
 exports.transformAngular = function transformAngular(
