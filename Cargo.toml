@@ -3,3 +3,8 @@ resolver = '2'
 members = [
     'packages/swc-angular-plugin',
 ]
+
+[profile.release]
+# Disable LTO to avoid linker error when using TransformPluginProgramMetadata#get_transform_plugin_config()
+# Cf. https://github.com/swc-project/swc/issues/7934
+lto = false
