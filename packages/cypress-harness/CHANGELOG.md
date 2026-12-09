@@ -1,3 +1,7 @@
+## 0.8.18 (2026-12-09)
+
+This was a version bump only for cypress-harness to align it with other projects, there were no code changes.
+
 ## 0.8.17 (2026-10-24)
 
 ### 🩹 Fixes

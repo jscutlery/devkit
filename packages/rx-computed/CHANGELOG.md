@@ -1,3 +1,9 @@
+## 0.7.17 (2026-12-09)
+
+### 🧱 Updated Dependencies
+
+- Updated operators to 3.2.17
+
 ## 0.7.16 (2026-10-24)
 
 ### 🧱 Updated Dependencies

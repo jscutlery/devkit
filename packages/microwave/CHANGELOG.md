@@ -1,3 +1,9 @@
+## 0.5.18 (2026-12-09)
+
+### 🧱 Updated Dependencies
+
+- Updated cypress-harness to 0.8.18
+
 ## 0.5.17 (2026-10-24)
 
 ### 🧱 Updated Dependencies

@@ -1,3 +1,14 @@
+## 0.23.2 (2026-12-09)
+
+### 🩹 Fixes
+
+- 📦 update dependency tslib to v2.9.1 ([#1145](https://github.com/jscutlery/devkit/pull/1145))
+- 📦 update dependency rollup to v4.68.2 ([#1136](https://github.com/jscutlery/devkit/pull/1136))
+- 📦 update dependency @babel/core to v7.29.13 ([#1129](https://github.com/jscutlery/devkit/pull/1129))
+- 📦 update dependency zone.js to v0.16.3 ([#1120](https://github.com/jscutlery/devkit/pull/1120))
+- 📦 update dependency rollup to v4.65.1 ([#1118](https://github.com/jscutlery/devkit/pull/1118))
+- 📦 update dependency @babel/core to v7.29.7 ([#1116](https://github.com/jscutlery/devkit/pull/1116))
+
 ## 0.23.1 (2026-10-24)
 
 This was a version bump only for swc-angular to align it with other projects, there were no code changes.

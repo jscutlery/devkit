@@ -1,3 +1,7 @@
+## 0.10.17 (2026-12-09)
+
+This was a version bump only for playwright-ct-angular to align it with other projects, there were no code changes.
+
 ## 0.10.16 (2026-10-24)
 
 This was a version bump only for playwright-ct-angular to align it with other projects, there were no code changes.
