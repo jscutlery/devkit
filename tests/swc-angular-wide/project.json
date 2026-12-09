@@ -19,7 +19,10 @@
         "commands": [
           "jest",
           "jest -c jest-no-define-for-class-fields.config.ts",
-          "vitest"
+          "vitest",
+          "jest -c jest-next.config.ts",
+          "jest -c jest-next-no-define-for-class-fields.config.ts",
+          "vitest -c vitest-next.config.mts"
         ]
       }
     }
