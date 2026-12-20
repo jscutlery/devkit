@@ -66,16 +66,16 @@ importers:
     devDependencies:
       '@analogjs/vite-plugin-angular':
         specifier: 2.9.8
-        version: 2.9.8(fc2e97584ad4d7f11968bafb2dc08ce2)
+        version: 2.9.8(88d55f9028f7f601e11330a83d89e822)
       '@angular-devkit/build-angular':
-        specifier: 21.2.32
-        version: 21.2.32(d852d747d7a11991a5f9b31d02c78dff)
+        specifier: 21.2.34
+        version: 21.2.34(d852d747d7a11991a5f9b31d02c78dff)
       '@angular-devkit/core':
-        specifier: 21.2.32
-        version: 21.2.32(chokidar@5.0.0)
+        specifier: 21.2.34
+        version: 21.2.34(chokidar@5.0.0)
       '@angular-devkit/schematics':
-        specifier: 21.2.32
-        version: 21.2.32(chokidar@5.0.0)
+        specifier: 21.2.34
+        version: 21.2.34(chokidar@5.0.0)
       '@angular-eslint/eslint-plugin':
         specifier: 21.4.0
         version: 21.4.0(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
@@ -117,7 +117,7 @@ importers:
         version: 2.3.0(@napi-rs/cli@3.10.9(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))
       '@nx/angular':
         specifier: 24.0.7
-        version: 24.0.7(8b1933fcffcb0f2be83d181c4f06da42)
+        version: 24.0.7(1155e9f1ef57228bf435a38061ab83a1)
       '@nx/cypress':
         specifier: 24.0.7
         version: 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(1ea27cb2f21904737982d9bbf55e1066))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.5.1)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
@@ -164,8 +164,8 @@ importers:
         specifier: 1.50.1
         version: 1.50.1
       '@schematics/angular':
-        specifier: 21.2.32
-        version: 21.2.32(chokidar@5.0.0)
+        specifier: 21.2.34
+        version: 21.2.34(chokidar@5.0.0)
       '@swc-node/register':
         specifier: 1.12.1
         version: 1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3)
@@ -489,13 +489,13 @@ packages:
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     hasBin: true
 
-  '@angular-devkit/architect@0.2102.32':
-    resolution: {integrity: sha512-HnCTdO1Fm188H7zzq8kFfjCwd33YogM3ZnJwd+yJYaadRj5mIPU8qf5dzu+nhBaud4mTNZMN5GgbXu0b5JYL9A==}
+  '@angular-devkit/architect@0.2102.34':
+    resolution: {integrity: sha512-EqIUmMnNa+wzU5RSRwyRfoKRYdrHHz0UUwztUw1l/mYFqnDhd5ud9wG2jlfX7f283HKqU20+MvGhmrwnPRAbrA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     hasBin: true
 
-  '@angular-devkit/build-angular@21.2.32':
-    resolution: {integrity: sha512-3zxd1pDmtKPAAdE/snk61xnmXZDPUxvtCZdHkfwpLnGqE30FITUwNDS4DV3JgcCful+Lx5pFLO/RTkez8FGOhw==}
+  '@angular-devkit/build-angular@21.2.34':
+    resolution: {integrity: sha512-ZLQLF/HXL32VF3NKl36sANjhrFpSGnQG6DPyy9ns/pEiP4++F4w5/dauKJMiLIOp20NAPc6AikhUXxus/WjBJw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
       '@angular/compiler-cli': ^21.0.0
@@ -504,7 +504,7 @@ packages:
       '@angular/platform-browser': ^21.0.0
       '@angular/platform-server': ^21.0.0
       '@angular/service-worker': ^21.0.0
-      '@angular/ssr': ^21.2.32
+      '@angular/ssr': ^21.2.34
       '@web/test-runner': ^0.20.0
       browser-sync: ^3.0.2
       jest: ^30.2.0
@@ -544,8 +544,8 @@ packages:
       tailwindcss:
         optional: true
 
-  '@angular-devkit/build-webpack@0.2102.32':
-    resolution: {integrity: sha512-7AzSFxhsB3JH8G687zQkyQiDojBbMcUAfofmIKCD9Y3bDC9NpK9EXo5xLthJv0X/c3wJxgim5gYF1f4dMoB7ug==}
+  '@angular-devkit/build-webpack@0.2102.34':
+    resolution: {integrity: sha512-NjQVycGCHjA+7A8kdPIAcFNz2BJ/gBKnXufwH5Pd+5069P3mmgWOfHQFPi3LXHgsjLJDvmoJHLNy2Cpg6ZiJoA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
       webpack: ^5.30.0
@@ -569,8 +569,8 @@ packages:
       chokidar:
         optional: true
 
-  '@angular-devkit/core@21.2.32':
-    resolution: {integrity: sha512-qcA0qRem7G8iZ4H7T2pQizWp0E20IzP93si7JPl+FkVDHgWY+dR7o8Q6BbTDcO8OyjovF0LAJHtjBpU6oXrx+A==}
+  '@angular-devkit/core@21.2.34':
+    resolution: {integrity: sha512-6i6lJHDLRHaXpOL6erMTCFUwbx9pJKZ9t6MQXuwc07H30z/6BzF0WuSJBf1ZzhV4m1vnNi12xfDZ39P/szoCcw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
       chokidar: ^5.0.0
@@ -582,8 +582,8 @@ packages:
     resolution: {integrity: sha512-Nqq0ioCUxrbEX+L4KOarETcZZJNnJ1mAJ0ubO4VM91qnn8RBBM9SnQ91590TfC34Szk/wh+3+Uj6KUvTJNuegQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
 
-  '@angular-devkit/schematics@21.2.32':
-    resolution: {integrity: sha512-c5fg8hYylRBPygPRQYUBnG//d5/K3B+mzqFzfpibQgnpzHw8ahSXIBaRs3O86yzKo3x97pEgVMktQ4inEb88xQ==}
+  '@angular-devkit/schematics@21.2.34':
+    resolution: {integrity: sha512-Hw9/98JkmuTgekpWjFSUgxK4+TDNKdHsOIDSdcFEFHW3kjd4/FHArwX3bhYW2cd6GUZut3b6oBnHllOFuaWlSQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
 
   '@angular-eslint/builder@21.4.0':
@@ -637,8 +637,8 @@ packages:
     peerDependencies:
       '@angular/core': 21.1.4
 
-  '@angular/build@21.2.32':
-    resolution: {integrity: sha512-XJ6pnkMK5ceJZYlUQNzChMexdtQ4zOoBrhVUZ45mq0gt9rRJ6rwH0lLy6pMOxxcf0ikLRc7yILIQe8D+Fp1JxA==}
+  '@angular/build@21.2.34':
+    resolution: {integrity: sha512-5bF05fOSjRLixxi7j+rofhqw81a5VC4xQajV9HgiCzIKZ3YnCsgz7NTVoehCANjsZ2/JtVhdQzFQ4+JnP7lyVw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
       '@angular/compiler': ^21.0.0
@@ -648,7 +648,7 @@ packages:
       '@angular/platform-browser': ^21.0.0
       '@angular/platform-server': ^21.0.0
       '@angular/service-worker': ^21.0.0
-      '@angular/ssr': ^21.2.32
+      '@angular/ssr': ^21.2.34
       karma: ^6.4.0
       less: ^4.2.0
       ng-packagr: ^21.0.0
@@ -843,10 +843,6 @@ packages:
     resolution: {integrity: sha512-OoK6239jHPuSQOoS0kfTVKn0b/rVTk0seKq4Gd2UMLtmOVLjDC0ki3e+c90Trqv2gMfvJFqkiljrr568+qddiw==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-compilation-targets@7.29.13':
-    resolution: {integrity: sha512-8WxJ4/Vmes3ghacj8VOJy3NW8eyHiFY/4thU/LSBuBE470+igjR/j1ZTNn8fV5VdNrLx6iXUwig526UdOvfP0w==}
-    engines: {node: '>=6.9.0'}
-
   '@babel/helper-compilation-targets@7.29.17':
     resolution: {integrity: sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==}
     engines: {node: '>=6.9.0'}
@@ -891,12 +887,6 @@ packages:
   '@babel/helper-module-imports@7.29.7':
     resolution: {integrity: sha512-ejHwrQQYcm9xnTivShn2IDOlIzInN34AXskvq9QicvCtEzq1Vzclu/tKF8Jq1Cg8JG2GL6/EmjgsCT7lXepE3g==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/helper-module-transforms@7.29.13':
-    resolution: {integrity: sha512-/U96wOz+SCoZ7Da/8kjDGltcNY280JPQcRNPK0Hk3PTbdpaiBDQImtC6JsbVwb1HGMr3usZQU2WsWVjhYNmRzw==}
-    engines: {node: '>=6.9.0'}
-    peerDependencies:
-      '@babel/core': ^7.0.0
 
   '@babel/helper-module-transforms@7.29.20':
     resolution: {integrity: sha512-rKaxCI9DAri2gcz+ha+Ck14stgOhrMtJ6GDbh5I2J21YjaR6pjlRG3hCrTmXk0NVmcDJXH0OYQgPanW3k9SI9A==}
@@ -976,10 +966,6 @@ packages:
 
   '@babel/helpers@7.29.10':
     resolution: {integrity: sha512-EMCx3AGZ3WfAl6ht7AyQoPm2Lh+BGYEMdc4Q6Hf7uSCDOZFuLq44qNwL+iaim8VlyYhRAo4X43+weadK8ZB4Yg==}
-    engines: {node: '>=6.9.0'}
-
-  '@babel/helpers@7.29.13':
-    resolution: {integrity: sha512-laoRpD/kO/iA4CDlgJbixHekg7oPvWALK0PQyK3Ob2I2njZRvVAD77RfWCIImtqWCq6KijoBoZK7bp/HlTWASQ==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helpers@7.29.20':
@@ -3820,8 +3806,8 @@ packages:
     resolution: {integrity: sha512-VjHyKEqXAwYZK+HY7iJctYvRm3TFEbaQxeZwvAG1QRkoo1a39phMY8J6x9tUEqJI03W6MysB8F2jacI6wvcx+w==}
     engines: {node: '>= 12.22.0'}
 
-  '@ngtools/webpack@21.2.32':
-    resolution: {integrity: sha512-OFWQFqtKJIeT0phWc49EwDNrNGKp7tf8pPmkNBJ9asaXriym5wTYY+7TqIr5FU3rMC1fyGc67LXDIQ7NLewITA==}
+  '@ngtools/webpack@21.2.34':
+    resolution: {integrity: sha512-q50/5yUggfGSfKQe/3hVAYWL20a72z+W47s4lhfJF47Vbk5G3pLNBSmOKbPTpRy6urMSr0FrZTGR6Eqw3wHDBQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
       '@angular/compiler-cli': ^21.0.0
@@ -5065,8 +5051,8 @@ packages:
     resolution: {integrity: sha512-I1zdSNzdbrVCWpeE2NsZQmIoa9m0nlw4INgdGIkqUH6FgwvoGKC0RoOxKAmm6HHVJ48FE/sPI13dwAeK89ow5A==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
 
-  '@schematics/angular@21.2.32':
-    resolution: {integrity: sha512-ohnm3+TK2lgzHn/8urV2MQkP+jbo7vT26yCVnisMVhqXz0EDM1KXEsib7lFkSLYqvtZ4t1XltEbSG2NixK7RwA==}
+  '@schematics/angular@21.2.34':
+    resolution: {integrity: sha512-PQeoKn4WnfS/WGegH+mV4hX2H+2Ngqp6RXZsOdXvcrIF8itXhOyPFeKQjyTfR4lE8DKQ0LA9tFSrMrK9AxX2Jw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
 
   '@sigstore/bundle@4.0.0':
@@ -11437,15 +11423,15 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
-  '@analogjs/vite-plugin-angular@2.9.8(fc2e97584ad4d7f11968bafb2dc08ce2)':
+  '@analogjs/vite-plugin-angular@2.9.8(88d55f9028f7f601e11330a83d89e822)':
     dependencies:
       magic-string: 0.30.21
       obug: 2.1.1
       oxc-parser: 0.121.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@angular-devkit/build-angular': 21.2.32(d852d747d7a11991a5f9b31d02c78dff)
-      '@angular/build': 21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
+      '@angular-devkit/build-angular': 21.2.34(d852d747d7a11991a5f9b31d02c78dff)
+      '@angular/build': 21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
       vite: 8.3.8(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(sass@1.97.3)(terser@5.46.0)(tsx@4.23.16)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@emnapi/core'
@@ -11465,20 +11451,20 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/architect@0.2102.32(chokidar@5.0.0)':
+  '@angular-devkit/architect@0.2102.34(chokidar@5.0.0)':
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/build-angular@21.2.32(d852d747d7a11991a5f9b31d02c78dff)':
+  '@angular-devkit/build-angular@21.2.34(d852d747d7a11991a5f9b31d02c78dff)':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@angular-devkit/architect': 0.2102.32(chokidar@5.0.0)
-      '@angular-devkit/build-webpack': 0.2102.32(chokidar@5.0.0)(webpack-dev-server@5.2.6(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.8.1)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3)))(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
-      '@angular/build': 21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.23)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.8.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
+      '@angular-devkit/architect': 0.2102.34(chokidar@5.0.0)
+      '@angular-devkit/build-webpack': 0.2102.34(chokidar@5.0.0)(webpack-dev-server@5.2.6(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.8.1)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3)))(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
+      '@angular/build': 21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.23)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.8.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
       '@angular/compiler-cli': 21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3)
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/generator': 7.29.1
@@ -11490,11 +11476,11 @@ snapshots:
       '@babel/preset-env': 7.29.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.2
       '@discoveryjs/json-ext': 0.6.3
-      '@ngtools/webpack': 21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
+      '@ngtools/webpack': 21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
       ansi-colors: 4.1.3
       autoprefixer: 10.4.27(postcss@8.5.23)
       babel-loader: 10.0.0(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
-      browserslist: 4.29.5
+      browserslist: 4.29.6
       copy-webpack-plugin: 14.0.0(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
       css-loader: 7.1.3(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
       esbuild-wasm: 0.28.1
@@ -11573,9 +11559,9 @@ snapshots:
       - webpack-cli
       - yaml
 
-  '@angular-devkit/build-webpack@0.2102.32(chokidar@5.0.0)(webpack-dev-server@5.2.6(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.8.1)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3)))(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))':
+  '@angular-devkit/build-webpack@0.2102.34(chokidar@5.0.0)(webpack-dev-server@5.2.6(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.8.1)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3)))(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))':
     dependencies:
-      '@angular-devkit/architect': 0.2102.32(chokidar@5.0.0)
+      '@angular-devkit/architect': 0.2102.34(chokidar@5.0.0)
       rxjs: 7.8.2
       webpack: 5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3)
       webpack-dev-server: 5.2.6(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.8.1)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))
@@ -11604,7 +11590,7 @@ snapshots:
     optionalDependencies:
       chokidar: 5.0.0
 
-  '@angular-devkit/core@21.2.32(chokidar@5.0.0)':
+  '@angular-devkit/core@21.2.34(chokidar@5.0.0)':
     dependencies:
       ajv: 8.18.0
       ajv-formats: 3.0.1
@@ -11625,9 +11611,9 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/schematics@21.2.32(chokidar@5.0.0)':
+  '@angular-devkit/schematics@21.2.34(chokidar@5.0.0)':
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
       jsonc-parser: 3.3.1
       magic-string: 0.30.21
       ora: 9.3.0
@@ -11638,7 +11624,7 @@ snapshots:
   '@angular-eslint/builder@21.4.0(@angular/cli@21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1))(chokidar@5.0.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)':
     dependencies:
       '@angular-devkit/architect': 0.2102.28(chokidar@5.0.0)
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
       '@angular/cli': 21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1)
       eslint: 9.14.0(jiti@2.7.0)(supports-color@8.1.1)
       typescript: 5.9.3
@@ -11682,8 +11668,8 @@ snapshots:
 
   '@angular-eslint/schematics@21.4.0(@angular-eslint/template-parser@21.4.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3))(@angular/cli@21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1))(@typescript-eslint/types@8.72.0)(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(chokidar@5.0.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)':
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
-      '@angular-devkit/schematics': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
+      '@angular-devkit/schematics': 21.2.34(chokidar@5.0.0)
       '@angular-eslint/eslint-plugin': 21.4.0(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
       '@angular-eslint/eslint-plugin-template': 21.4.0(@angular-eslint/template-parser@21.4.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3))(@typescript-eslint/types@8.72.0)(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
       '@angular/cli': 21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1)
@@ -11717,10 +11703,10 @@ snapshots:
       '@angular/core': 21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)
       tslib: 2.9.1
 
-  '@angular/build@21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.23)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.8.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)':
+  '@angular/build@21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.23)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.8.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@angular-devkit/architect': 0.2102.32(chokidar@5.0.0)
+      '@angular-devkit/architect': 0.2102.34(chokidar@5.0.0)
       '@angular/compiler': 21.1.4
       '@angular/compiler-cli': 21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3)
       '@babel/core': 7.29.7(supports-color@8.1.1)
@@ -11729,7 +11715,7 @@ snapshots:
       '@inquirer/confirm': 5.1.21(@types/node@24.19.5)
       '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(sass@1.97.3)(terser@5.46.0)(tsx@4.23.16)(yaml@2.9.0))
       beasties: 0.4.1
-      browserslist: 4.29.5
+      browserslist: 4.29.6
       esbuild: 0.28.1
       https-proxy-agent: 7.0.6(supports-color@8.1.1)
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
@@ -11773,10 +11759,10 @@ snapshots:
       - tsx
       - yaml
 
-  '@angular/build@21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)':
+  '@angular/build@21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@angular-devkit/architect': 0.2102.32(chokidar@5.0.0)
+      '@angular-devkit/architect': 0.2102.34(chokidar@5.0.0)
       '@angular/compiler': 21.1.4
       '@angular/compiler-cli': 21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3)
       '@babel/core': 7.29.7(supports-color@8.1.1)
@@ -11785,7 +11771,7 @@ snapshots:
       '@inquirer/confirm': 5.1.21(@types/node@24.19.5)
       '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(sass@1.97.3)(terser@5.46.0)(tsx@4.23.16)(yaml@2.9.0))
       beasties: 0.4.1
-      browserslist: 4.29.5
+      browserslist: 4.29.6
       esbuild: 0.28.1
       https-proxy-agent: 7.0.6(supports-color@8.1.1)
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
@@ -12031,15 +12017,15 @@ snapshots:
 
   '@babel/core@7.29.7(supports-color@8.1.1)':
     dependencies:
-      '@babel/code-frame': 7.29.7
-      '@babel/generator': 7.29.13
-      '@babel/helper-compilation-targets': 7.29.13
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
-      '@babel/helpers': 7.29.13
-      '@babel/parser': 7.29.13
-      '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
-      '@babel/types': 7.29.11
+      '@babel/code-frame': 7.29.20
+      '@babel/generator': 7.29.21
+      '@babel/helper-compilation-targets': 7.29.17
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helpers': 7.29.20
+      '@babel/parser': 7.29.21
+      '@babel/template': 7.29.17
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
       '@jridgewell/remapping': 2.3.5
       convert-source-map: 2.0.0
       debug: 4.4.3(supports-color@8.1.1)
@@ -12051,8 +12037,8 @@ snapshots:
 
   '@babel/generator@7.29.1':
     dependencies:
-      '@babel/parser': 7.29.13
-      '@babel/types': 7.29.11
+      '@babel/parser': 7.29.21
+      '@babel/types': 7.29.20
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
       jsesc: 3.1.0
@@ -12083,19 +12069,11 @@ snapshots:
 
   '@babel/helper-annotate-as-pure@7.27.3':
     dependencies:
-      '@babel/types': 7.29.11
+      '@babel/types': 7.29.20
 
   '@babel/helper-annotate-as-pure@7.29.7':
     dependencies:
       '@babel/types': 7.29.11
-
-  '@babel/helper-compilation-targets@7.29.13':
-    dependencies:
-      '@babel/compat-data': 7.29.7
-      '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.29.5
-      lru-cache: 5.1.1
-      semver: 6.3.1
 
   '@babel/helper-compilation-targets@7.29.17':
     dependencies:
@@ -12156,7 +12134,7 @@ snapshots:
   '@babel/helper-define-polyfill-provider@0.6.8(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       debug: 4.4.3(supports-color@8.1.1)
       lodash.debounce: 4.0.8
@@ -12167,7 +12145,7 @@ snapshots:
   '@babel/helper-define-polyfill-provider@0.6.8(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       debug: 4.4.3(supports-color@8.1.1)
       lodash.debounce: 4.0.8
@@ -12200,27 +12178,18 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.29.13(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
-    dependencies:
-      '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@babel/helper-module-transforms@7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
-    dependencies:
-      '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - supports-color
-
   '@babel/helper-module-transforms@7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
+      '@babel/helper-validator-identifier': 7.29.20
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+    transitivePeerDependencies:
+      - supports-color
+
+  '@babel/helper-module-transforms@7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
+    dependencies:
+      '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-validator-identifier': 7.29.20
       '@babel/traverse': 7.29.20(supports-color@8.1.1)
@@ -12256,7 +12225,7 @@ snapshots:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-annotate-as-pure': 7.27.3
       '@babel/helper-wrap-function': 7.28.6(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12265,7 +12234,7 @@ snapshots:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-annotate-as-pure': 7.27.3
       '@babel/helper-wrap-function': 7.28.6(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12274,7 +12243,7 @@ snapshots:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-member-expression-to-functions': 7.29.7(supports-color@8.1.1)
       '@babel/helper-optimise-call-expression': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12283,20 +12252,20 @@ snapshots:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-member-expression-to-functions': 7.29.7(supports-color@8.1.1)
       '@babel/helper-optimise-call-expression': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/helper-skip-transparent-expression-wrappers@7.29.7(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
-      '@babel/types': 7.29.11
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
     transitivePeerDependencies:
       - supports-color
 
   '@babel/helper-split-export-declaration@7.24.7':
     dependencies:
-      '@babel/types': 7.29.11
+      '@babel/types': 7.29.20
 
   '@babel/helper-string-parser@7.27.1': {}
 
@@ -12316,9 +12285,9 @@ snapshots:
 
   '@babel/helper-wrap-function@7.28.6(supports-color@8.1.1)':
     dependencies:
-      '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
-      '@babel/types': 7.29.11
+      '@babel/template': 7.29.17
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
     transitivePeerDependencies:
       - supports-color
 
@@ -12326,11 +12295,6 @@ snapshots:
     dependencies:
       '@babel/template': 7.29.7
       '@babel/types': 7.29.8
-
-  '@babel/helpers@7.29.13':
-    dependencies:
-      '@babel/template': 7.29.7
-      '@babel/types': 7.29.11
 
   '@babel/helpers@7.29.20':
     dependencies:
@@ -12357,7 +12321,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12365,7 +12329,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12411,7 +12375,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12419,7 +12383,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12589,7 +12553,7 @@ snapshots:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.27.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12598,14 +12562,14 @@ snapshots:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.27.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-async-to-generator@7.28.6(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.27.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -12614,7 +12578,7 @@ snapshots:
   '@babel/plugin-transform-async-to-generator@7.28.6(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.27.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -12676,11 +12640,11 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-annotate-as-pure': 7.27.3
-      '@babel/helper-compilation-targets': 7.29.13
-      '@babel/helper-globals': 7.29.7
+      '@babel/helper-compilation-targets': 7.29.17
+      '@babel/helper-globals': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-replace-supers': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12688,11 +12652,11 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-annotate-as-pure': 7.27.3
-      '@babel/helper-compilation-targets': 7.29.13
-      '@babel/helper-globals': 7.29.7
+      '@babel/helper-compilation-targets': 7.29.17
+      '@babel/helper-globals': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-replace-supers': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12700,19 +12664,19 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/template': 7.29.7
+      '@babel/template': 7.29.17
 
   '@babel/plugin-transform-computed-properties@7.28.6(@babel/core@7.29.7(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/template': 7.29.7
+      '@babel/template': 7.29.17
 
   '@babel/plugin-transform-destructuring@7.28.5(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12720,7 +12684,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12823,18 +12787,18 @@ snapshots:
   '@babel/plugin-transform-function-name@7.27.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-function-name@7.27.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -12881,7 +12845,7 @@ snapshots:
   '@babel/plugin-transform-modules-amd@7.27.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12889,7 +12853,7 @@ snapshots:
   '@babel/plugin-transform-modules-amd@7.27.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12897,7 +12861,7 @@ snapshots:
   '@babel/plugin-transform-modules-commonjs@7.28.6(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12905,7 +12869,7 @@ snapshots:
   '@babel/plugin-transform-modules-commonjs@7.28.6(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12913,27 +12877,27 @@ snapshots:
   '@babel/plugin-transform-modules-systemjs@7.29.0(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/helper-validator-identifier': 7.29.20
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-modules-systemjs@7.29.0(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/helper-validator-identifier': 7.29.20
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-modules-umd@7.27.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12941,7 +12905,7 @@ snapshots:
   '@babel/plugin-transform-modules-umd@7.27.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-transforms': 7.29.13(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
     transitivePeerDependencies:
       - supports-color
@@ -12991,22 +12955,22 @@ snapshots:
   '@babel/plugin-transform-object-rest-spread@7.28.6(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/plugin-transform-destructuring': 7.28.5(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-parameters': 7.27.7(@babel/core@7.29.21(supports-color@8.1.1))
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@babel/plugin-transform-object-rest-spread@7.28.6(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/plugin-transform-destructuring': 7.28.5(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-parameters': 7.27.7(@babel/core@7.29.7(supports-color@8.1.1))
-      '@babel/traverse': 7.29.13(supports-color@8.1.1)
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -13170,7 +13134,7 @@ snapshots:
   '@babel/plugin-transform-runtime@7.29.0(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       babel-plugin-polyfill-corejs2: 0.4.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       babel-plugin-polyfill-corejs3: 0.13.0(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
@@ -13182,7 +13146,7 @@ snapshots:
   '@babel/plugin-transform-runtime@7.29.0(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
       babel-plugin-polyfill-corejs2: 0.4.17(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       babel-plugin-polyfill-corejs3: 0.13.0(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
@@ -13306,11 +13270,11 @@ snapshots:
 
   '@babel/preset-env@7.29.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/compat-data': 7.29.7
+      '@babel/compat-data': 7.29.17
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/helper-validator-option': 7.29.7
+      '@babel/helper-validator-option': 7.29.17
       '@babel/plugin-bugfix-firefox-class-in-computed-class-key': 7.28.5(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-bugfix-safari-class-field-initializer-scope': 7.27.1(@babel/core@7.29.21(supports-color@8.1.1))
       '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': 7.27.1(@babel/core@7.29.21(supports-color@8.1.1))
@@ -13382,11 +13346,11 @@ snapshots:
 
   '@babel/preset-env@7.29.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/compat-data': 7.29.7
+      '@babel/compat-data': 7.29.17
       '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@babel/helper-compilation-targets': 7.29.13
+      '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/helper-validator-option': 7.29.7
+      '@babel/helper-validator-option': 7.29.17
       '@babel/plugin-bugfix-firefox-class-in-computed-class-key': 7.28.5(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-bugfix-safari-class-field-initializer-scope': 7.27.1(@babel/core@7.29.7(supports-color@8.1.1))
       '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': 7.27.1(@babel/core@7.29.7(supports-color@8.1.1))
@@ -13460,14 +13424,14 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/types': 7.29.11
+      '@babel/types': 7.29.20
       esutils: 2.0.3
 
   '@babel/preset-modules@0.1.6-no-external-plugins(@babel/core@7.29.7(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/types': 7.29.11
+      '@babel/types': 7.29.20
       esutils: 2.0.3
 
   '@babel/preset-react@7.28.5(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
@@ -15639,7 +15603,7 @@ snapshots:
       '@napi-rs/wasm-tools-win32-ia32-msvc': 1.1.0
       '@napi-rs/wasm-tools-win32-x64-msvc': 1.1.0
 
-  '@ngtools/webpack@21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))':
+  '@ngtools/webpack@21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.112.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)(uglify-js@3.19.3))':
     dependencies:
       '@angular/compiler-cli': 21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3)
       typescript: 5.9.3
@@ -15758,15 +15722,15 @@ snapshots:
       node-gyp: 12.3.0
       proc-log: 6.1.0
 
-  '@nx/angular@24.0.7(8b1933fcffcb0f2be83d181c4f06da42)':
+  '@nx/angular@24.0.7(1155e9f1ef57228bf435a38061ab83a1)':
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
-      '@angular-devkit/schematics': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
+      '@angular-devkit/schematics': 21.2.34(chokidar@5.0.0)
       '@nx/devkit': 24.0.7(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))
       '@nx/eslint': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(1ea27cb2f21904737982d9bbf55e1066))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)
       '@nx/js': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@5.9.3)
-      '@schematics/angular': 21.2.32(chokidar@5.0.0)
+      '@schematics/angular': 21.2.34(chokidar@5.0.0)
       '@typescript-eslint/type-utils': 8.72.2(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       jsonc-parser: 3.3.1
       magic-string: 0.30.21
@@ -15776,8 +15740,8 @@ snapshots:
       semver: 7.8.5
       tslib: 2.9.1
     optionalDependencies:
-      '@angular-devkit/build-angular': 21.2.32(d852d747d7a11991a5f9b31d02c78dff)
-      '@angular/build': 21.2.32(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
+      '@angular-devkit/build-angular': 21.2.34(d852d747d7a11991a5f9b31d02c78dff)
+      '@angular/build': 21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
       '@nx/cypress': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(1ea27cb2f21904737982d9bbf55e1066))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.5.1)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.31(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       ng-packagr: 21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3)
     transitivePeerDependencies:
@@ -16880,10 +16844,10 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@schematics/angular@21.2.32(chokidar@5.0.0)':
+  '@schematics/angular@21.2.34(chokidar@5.0.0)':
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
-      '@angular-devkit/schematics': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
+      '@angular-devkit/schematics': 21.2.34(chokidar@5.0.0)
       jsonc-parser: 3.3.1
     transitivePeerDependencies:
       - chokidar
@@ -17814,8 +17778,8 @@ snapshots:
 
   angular-eslint@21.4.0(@angular/cli@21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1))(chokidar@5.0.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript-eslint@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3):
     dependencies:
-      '@angular-devkit/core': 21.2.32(chokidar@5.0.0)
-      '@angular-devkit/schematics': 21.2.32(chokidar@5.0.0)
+      '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
+      '@angular-devkit/schematics': 21.2.34(chokidar@5.0.0)
       '@angular-eslint/builder': 21.4.0(@angular/cli@21.1.4(@types/node@24.19.5)(chokidar@5.0.0)(supports-color@8.1.1))(chokidar@5.0.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
       '@angular-eslint/eslint-plugin': 21.4.0(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
       '@angular-eslint/eslint-plugin-template': 21.4.0(@angular-eslint/template-parser@21.4.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3))(@typescript-eslint/types@8.72.0)(@typescript-eslint/utils@8.75.0(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@5.9.3)
@@ -17947,8 +17911,8 @@ snapshots:
 
   autoprefixer@10.4.27(postcss@8.5.23):
     dependencies:
-      browserslist: 4.29.5
-      caniuse-lite: 1.0.30001819
+      browserslist: 4.29.6
+      caniuse-lite: 1.0.30001832
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.23
@@ -18043,7 +18007,7 @@ snapshots:
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      '@babel/compat-data': 7.29.7
+      '@babel/compat-data': 7.29.17
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-define-polyfill-provider': 0.6.8(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       semver: 6.3.1
@@ -18052,7 +18016,7 @@ snapshots:
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      '@babel/compat-data': 7.29.7
+      '@babel/compat-data': 7.29.17
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/helper-define-polyfill-provider': 0.6.8(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       semver: 6.3.1
@@ -18740,7 +18704,7 @@ snapshots:
 
   core-js-compat@3.49.0:
     dependencies:
-      browserslist: 4.29.5
+      browserslist: 4.29.6
 
   core-util-is@1.0.2: {}
 
@@ -20336,7 +20300,7 @@ snapshots:
   istanbul-lib-instrument@6.0.3(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/parser': 7.29.13
+      '@babel/parser': 7.29.21
       '@istanbuljs/schema': 0.1.6
       istanbul-lib-coverage: 3.2.2
       semver: 7.7.4
@@ -22319,13 +22283,13 @@ snapshots:
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.35)
       postcss: 8.5.35
-      postcss-selector-parser: 7.1.1
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
   postcss-modules-scope@3.2.1(postcss@8.5.35):
     dependencies:
       postcss: 8.5.35
-      postcss-selector-parser: 7.1.1
+      postcss-selector-parser: 7.2.1
 
   postcss-modules-values@4.0.0(postcss@8.5.35):
     dependencies:
