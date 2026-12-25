@@ -117,10 +117,10 @@ importers:
         version: 2.3.0(@napi-rs/cli@3.10.9(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))
       '@nx/angular':
         specifier: 24.0.7
-        version: 24.0.7(34f36af92aa98d418d7bdc2085a4de50)
+        version: 24.0.7(f68be5a912ca3cb03a845d3db483f929)
       '@nx/cypress':
         specifier: 24.0.7
-        version: 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.6.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
+        version: 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.7.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@nx/devkit':
         specifier: 24.0.7
         version: 24.0.7(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))
@@ -153,7 +153,7 @@ importers:
         version: 24.0.7(65b8549574c8389a2f95b75e78d13f49)
       '@nx/web':
         specifier: 24.0.7
-        version: 24.0.7(789299c5e8ca4865ed6d24d3cede5bf9)
+        version: 24.0.7(b555f7aad199ffbb202a1edd33fc9d96)
       '@nx/workspace':
         specifier: 24.0.7
         version: 24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3)
@@ -212,8 +212,8 @@ importers:
         specifier: 30.5.2
         version: 30.5.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       cypress:
-        specifier: 16.6.0
-        version: 16.6.0
+        specifier: 16.7.0
+        version: 16.7.0
       cypress-pipe:
         specifier: ^2.0.0
         version: 2.0.1
@@ -318,7 +318,7 @@ importers:
         version: 5.17.1(@babel/core@7.29.21(supports-color@8.1.1))(@babel/preset-env@7.29.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(babel-loader@8.4.1(@babel/core@7.29.21(supports-color@8.1.1))(webpack@5.112.0(@swc/core@1.16.32(@swc/helpers@0.5.24))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.112.0(@swc/core@1.16.32(@swc/helpers@0.5.24))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(uglify-js@3.19.3))
       cypress:
         specifier: '*'
-        version: 16.6.0
+        version: 16.7.0
       cypress-pipe:
         specifier: '*'
         version: 2.0.1
@@ -6742,8 +6742,8 @@ packages:
   cypress-pipe@2.0.1:
     resolution: {integrity: sha512-RNlXNLuvsJbqdg/uIUiHmLoXvisg386JpU9A1wcwaEb7fVAvYrOLSoLqbsvb9L6RWOnu2CQoQtLliyoxvKJbvQ==}
 
-  cypress@16.6.0:
-    resolution: {integrity: sha512-a/abeiS3Knz+V7WJU7pXGfgBoQTOP2T2Syq0y5pFStHZ7a92ojE0xw9v1L8fXCnUuPEsv+Hb300HRDPjizDKXw==}
+  cypress@16.7.0:
+    resolution: {integrity: sha512-GB/Zt4xxoQgnM5ha0nKusIQe8wZavYBY/KWxpaqiqP9TR5z/QcfgyTf4Vi6JXBdxy0Awhp4rciqPIlNdI0M+Dg==}
     engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
 
@@ -15696,7 +15696,7 @@ snapshots:
       node-gyp: 12.3.0
       proc-log: 6.1.0
 
-  '@nx/angular@24.0.7(34f36af92aa98d418d7bdc2085a4de50)':
+  '@nx/angular@24.0.7(f68be5a912ca3cb03a845d3db483f929)':
     dependencies:
       '@angular-devkit/core': 21.2.34(chokidar@5.0.0)
       '@angular-devkit/schematics': 21.2.34(chokidar@5.0.0)
@@ -15716,7 +15716,7 @@ snapshots:
     optionalDependencies:
       '@angular-devkit/build-angular': 21.2.34(a23869c389921af96d250d950637f141)
       '@angular/build': 21.2.34(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@21.1.4)(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@21.1.4(@angular/animations@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@21.1.4(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.1.4(@angular/compiler@21.1.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.19.5)(chokidar@5.0.0)(jiti@2.7.0)(less@4.9.0(supports-color@8.1.1))(lightningcss@1.33.0)(ng-packagr@21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3))(postcss@8.5.35)(supports-color@8.1.1)(terser@5.46.0)(tslib@2.9.1)(tsx@4.23.16)(typescript@5.9.3)(vitest@4.1.12)(yaml@2.9.0)
-      '@nx/cypress': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.6.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
+      '@nx/cypress': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.7.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       ng-packagr: 21.2.7(@angular/compiler-cli@21.1.4(@angular/compiler@21.1.4)(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3)
     transitivePeerDependencies:
       - '@babel/traverse'
@@ -15731,7 +15731,7 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/cypress@24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.6.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
+  '@nx/cypress@24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.7.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@nx/devkit': 24.0.7(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))
       '@nx/eslint': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)
@@ -15741,7 +15741,7 @@ snapshots:
       tree-kill: 1.2.2
       tslib: 2.9.1
     optionalDependencies:
-      cypress: 16.6.0
+      cypress: 16.7.0
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@nx/jest'
@@ -16108,7 +16108,7 @@ snapshots:
       - supports-color
       - verdaccio
 
-  '@nx/web@24.0.7(789299c5e8ca4865ed6d24d3cede5bf9)':
+  '@nx/web@24.0.7(b555f7aad199ffbb202a1edd33fc9d96)':
     dependencies:
       '@nx/devkit': 24.0.7(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))
       '@nx/js': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
@@ -16117,7 +16117,7 @@ snapshots:
       picocolors: 1.1.1
       tslib: 2.9.1
     optionalDependencies:
-      '@nx/cypress': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.6.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
+      '@nx/cypress': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(cypress@16.7.0)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@nx/eslint': 24.0.7(@babel/traverse@7.29.13(supports-color@8.1.1))(@nx/jest@24.0.7(325c32da07fe3c7f301135ae819883e7))(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(eslint@9.14.0(jiti@2.7.0)(supports-color@8.1.1))(nx@24.0.7(@swc-node/register@1.12.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@5.9.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@5.9.3))(supports-color@8.1.1)
       '@nx/jest': 24.0.7(325c32da07fe3c7f301135ae819883e7)
       '@nx/vite': 24.0.7(65b8549574c8389a2f95b75e78d13f49)
@@ -18805,7 +18805,7 @@ snapshots:
 
   cypress-pipe@2.0.1: {}
 
-  cypress@16.6.0:
+  cypress@16.7.0:
     dependencies:
       '@cypress/request': 4.0.1
       '@cypress/xvfb': 1.2.4(supports-color@8.1.1)
