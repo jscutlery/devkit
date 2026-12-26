@@ -225,7 +225,8 @@
         "targetName": "component-test",
         "ciTargetName": "e2e-ci",
         "componentTestingTargetName": "component-test",
-        "openTargetName": "open-cypress"
+        "openTargetName": "open-cypress",
+        "installBinary": false
       },
       "include": ["packages/microwave/**/*", "tests/cypress-harness-wide/**/*"]
     },
@@ -235,7 +236,8 @@
         "targetName": "e2e",
         "ciTargetName": "e2e-ci",
         "componentTestingTargetName": "component-test",
-        "openTargetName": "open-cypress"
+        "openTargetName": "open-cypress",
+        "installBinary": false
       },
       "include": ["tests/cypress-harness-e2e/**/*"]
     },
