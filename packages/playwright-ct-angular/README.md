@@ -34,9 +34,9 @@ https://user-images.githubusercontent.com/2674658/206226065-ba856329-dda7-43b1-9
 * [⚠️ Known Limitations](#-known-limitations)
     * [🪄 The Magic Behind the Scenes](#-the-magic-behind-the-scenes)
     * [It is currently impossible to...](#it-is-currently-impossible-to)
-        * [...hold the component type in a variable](#hold-the-component-type-in-a-variable)
-        * [...use the component type elsewhere in the file.](#use-the-component-type-elsewhere-in-the-file)
-        * [...declare components in the same file.](#declare-components-in-the-same-file)
+        * [...hold the component type in a variable](#it-is-not-possible-to-hold-the-component-type-in-a-variable)
+        * [...use the component type elsewhere in the file.](#it-is-not-possible-to-use-the-component-type-elsewhere-in-the-file)
+        * [...declare components in the same file.](#it-is-not-possible-to-declare-components-in-the-same-file)
 * [📦 Setup](#-setup)
     * [1. Install](#1-install)
     * [2. Configure](#2-configure)
@@ -46,7 +46,7 @@ https://user-images.githubusercontent.com/2674658/206226065-ba856329-dda7-43b1-9
 
 # 🚀 Writing your first test
 
-First, you will have to set up Playwright Component Testing as [mentioned below](#setup).
+First, you will have to set up Playwright Component Testing as [mentioned below](#-setup).
 
 ⚠️ Make sure to check the [known limitations](#-known-limitations) before writing more tests.
 
